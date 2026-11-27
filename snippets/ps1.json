@@ -1,0 +1,146 @@
+{
+  "Advanced function": {
+    "prefix": "func",
+    "body": [
+      "function ${1:Verb-Noun} {",
+      "    [CmdletBinding()]",
+      "    param (",
+      "        [Parameter(Mandatory, ValueFromPipeline)]",
+      "        [${2:string}]\\$${3:InputObject}",
+      "    )",
+      "",
+      "    begin {",
+      "        \\$ErrorActionPreference = 'Stop'",
+      "    }",
+      "",
+      "    process {",
+      "        $0",
+      "    }",
+      "",
+      "    end {",
+      "    }",
+      "}"
+    ],
+    "description": "Advanced function with CmdletBinding and pipeline support"
+  },
+  "Comment-based help": {
+    "prefix": "help",
+    "body": [
+      "<#",
+      ".SYNOPSIS",
+      "    ${1:One-line summary.}",
+      "",
+      ".DESCRIPTION",
+      "    ${2:Longer description.}",
+      "",
+      ".PARAMETER ${3:Name}",
+      "    ${4:What it does.}",
+      "",
+      ".EXAMPLE",
+      "    ${5:Verb-Noun -Name 'value'}",
+      "",
+      ".OUTPUTS",
+      "    ${6:System.String}",
+      "#>"
+    ],
+    "description": "Comment-based help block"
+  },
+  "Parameter": {
+    "prefix": "param",
+    "body": [
+      "[Parameter(Mandatory${1:, ValueFromPipelineByPropertyName})]",
+      "[ValidateNotNullOrEmpty()]",
+      "[${2:string}]\\$${3:Name}"
+    ],
+    "description": "Parameter with validation"
+  },
+  "Try/Catch/Finally": {
+    "prefix": "try",
+    "body": [
+      "try {",
+      "    $1",
+      "} catch [${2:System.Exception}] {",
+      "    Write-Error -ErrorRecord \\$_",
+      "} finally {",
+      "    $0",
+      "}"
+    ],
+    "description": "try/catch/finally"
+  },
+  "Pester Describe": {
+    "prefix": "describe",
+    "body": [
+      "Describe '${1:Subject}' {",
+      "    BeforeAll {",
+      "        \\$script:ModuleRoot = Split-Path -Parent \\$PSScriptRoot",
+      "    }",
+      "",
+      "    Context '${2:when given valid input}' {",
+      "        It '${3:does the thing}' {",
+      "            $0",
+      "        }",
+      "    }",
+      "}"
+    ],
+    "description": "Pester Describe/Context/It scaffold"
+  },
+  "Pester It": {
+    "prefix": "it",
+    "body": [
+      "It '${1:should ...}' {",
+      "    ${2:\\$result} | Should -Be ${3:\\$expected}",
+      "}"
+    ],
+    "description": "Pester It block"
+  },
+  "Here-string (expandable)": {
+    "prefix": "here",
+    "body": [
+      "@\"",
+      "$0",
+      "\"@"
+    ],
+    "description": "Expandable here-string"
+  },
+  "Here-string (literal)": {
+    "prefix": "herel",
+    "body": [
+      "@'",
+      "$0",
+      "'@"
+    ],
+    "description": "Literal here-string"
+  },
+  "Hashtable": {
+    "prefix": "hash",
+    "body": [
+      "@{",
+      "    ${1:Key} = ${2:'value'}",
+      "}"
+    ],
+    "description": "Hashtable literal"
+  },
+  "ForEach-Object pipeline": {
+    "prefix": "foreach",
+    "body": [
+      "${1:\\$items} | ForEach-Object {",
+      "    $0",
+      "}"
+    ],
+    "description": "ForEach-Object pipeline block"
+  },
+  "Write-Verbose": {
+    "prefix": "verbose",
+    "body": [
+      "Write-Verbose -Message \"${1:message}\""
+    ],
+    "description": "Write-Verbose"
+  },
+  "Should -Throw": {
+    "prefix": "throw",
+    "body": [
+      "{ ${1:Invoke-Thing} } | Should -Throw -ExpectedMessage '${2:*pattern*}'"
+    ],
+    "description": "Pester exception assertion"
+  }
+}

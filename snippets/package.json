@@ -1,0 +1,9 @@
+{
+  "name": "psh-snippets",
+  "version": "1.0.0",
+  "contributes": {
+    "snippets": [
+      { "language": "ps1", "path": "./ps1.json" }
+    ]
+  }
+}

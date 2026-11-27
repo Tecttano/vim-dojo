@@ -114,10 +114,7 @@ function M.open()
   end)
   key("s", function()
     local i, skills = dojo.current()
-    if skills[i] then
-      dojo.mark(skills[i].name, true)
-      if dojo.config.on_learned then dojo.config.on_learned(skills[i].name) end
-    end
+    if skills[i] then dojo.mark(skills[i].name, true) end
     render(buf)
   end)
   key("b", function()

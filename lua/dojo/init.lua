@@ -6,7 +6,7 @@ local work = vim.fn.stdpath("state") .. "/dojo"
 local progress_file = work .. "/progress.json"
 
 M.config = {
-  on_learned = nil, -- function(name) called after a drill is solved
+  on_change = nil, -- function() called whenever progress changes
 }
 
 function M.setup(opts)
@@ -41,6 +41,7 @@ function M.mark(name, learned)
   p[name] = learned or nil
   vim.fn.mkdir(work, "p")
   vim.fn.writefile({ vim.json.encode(p) }, progress_file)
+  if M.config.on_change then vim.schedule(M.config.on_change) end
 end
 
 function M.is_learned(name)
@@ -74,7 +75,8 @@ function M.open(index, fresh)
 
   local prev = vim.api.nvim_get_current_buf()
   vim.cmd.edit(vim.fn.fnameescape(file))
-  if prev ~= vim.api.nvim_get_current_buf()
+  if vim.api.nvim_buf_is_valid(prev)
+    and prev ~= vim.api.nvim_get_current_buf()
     and vim.api.nvim_buf_get_name(prev):find(work, 1, true) == 1
     and not vim.bo[prev].modified then
     pcall(vim.api.nvim_buf_delete, prev, {})
@@ -105,9 +107,13 @@ function M.check(buf)
   end
 
   if not line then
+    local key = find(name).key
+    if M.is_learned(name) then
+      vim.notify("Solved " .. key .. ". :Dojo random for another.")
+      return
+    end
     M.mark(name, true)
-    vim.notify("Learned " .. find(name).key .. "!")
-    if M.config.on_learned then M.config.on_learned(name) end
+    vim.notify("Learned " .. key .. "!")
     vim.defer_fn(function() require("dojo.card").open() end, 600)
     return
   end
@@ -134,6 +140,17 @@ function M.command(arg)
   elseif arg == "reset" then
     local _, i = find(vim.fn.expand("%:t:r"))
     if i then M.open(i, true) end
+  elseif arg == "random" then
+    local learned, p = {}, M.progress()
+    for i, s in ipairs(M.skills()) do
+      if p[s.name] then table.insert(learned, i) end
+    end
+    if #learned == 0 then
+      vim.notify("Nothing learned yet. :Learn starts the ladder.")
+    else
+      math.randomseed(vim.uv.hrtime())
+      M.open(learned[math.random(#learned)], true)
+    end
   elseif arg == "list" then
     local lines, p = {}, M.progress()
     for i, s in ipairs(M.skills()) do

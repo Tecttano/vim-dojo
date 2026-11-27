@@ -1,0 +1,9 @@
+# Runtime / state that must not be shared between machines
+sessions/
+shada/
+spell/
+.netrwhist
+
+# PSES logs and session details (written into stdpath('cache'), but just in case)
+*.log
+session.json
