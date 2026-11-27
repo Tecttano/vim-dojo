@@ -1,0 +1,5 @@
+{
+ "key": "x",
+ "what": "x deletes the character under the cursor.",
+ "task": "Every line has extra letters. Move onto each extra letter (h j k l) and press x."
+}

@@ -1,0 +1,6 @@
+want: try harder
+try WRONG
+want: root the box
+root the WRONG
+want: read the docs
+WRONG the docs

@@ -1,0 +1,4 @@
+sudo apt update
+sudo apt upgrade
+sudo systemctl restart ssh
+sudo nmap -sS 10.10.10.5

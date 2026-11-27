@@ -1,0 +1,4 @@
+nmap -sC -sV
+gobuster dir
+nikto -h
+hydra

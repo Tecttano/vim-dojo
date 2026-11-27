@@ -1,0 +1,5 @@
+{
+ "key": "w",
+ "what": "w jumps forward to the start of the next word.",
+ "task": "Every word starts with an extra Q. Press w to land on each one, x to delete the Q."
+}

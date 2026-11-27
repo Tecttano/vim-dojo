@@ -1,0 +1,19 @@
+apple
+banana
+cherry
+date
+elderberry
+DELETE ME
+fig
+grape
+honeydew
+kiwi
+lemon
+DELETE ME
+mango
+nectarine
+orange
+papaya
+DELETE ME
+quince
+raspberry

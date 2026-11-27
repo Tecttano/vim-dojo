@@ -1,0 +1,5 @@
+{
+ "key": "dd",
+ "what": "dd deletes the whole line the cursor is on.",
+ "task": "Delete every JUNK line. Move with j and k, press dd on each."
+}

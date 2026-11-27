@@ -1,0 +1,5 @@
+1 recon
+3 exploit
+2 enumerate
+5 report
+4 privesc

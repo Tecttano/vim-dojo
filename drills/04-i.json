@@ -1,0 +1,5 @@
+{
+ "key": "i",
+ "what": "i enters insert mode BEFORE the cursor. <Esc> leaves it.",
+ "task": "Each command is missing 'sudo ' at the start. Cursor on the first letter, i, type 'sudo ', <Esc>."
+}

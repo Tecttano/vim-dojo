@@ -1,0 +1,5 @@
+{
+ "key": "dw",
+ "what": "dw deletes from the cursor to the start of the next word.",
+ "task": "Each line has one word typed twice. Put the cursor on the first copy and press dw."
+}

@@ -1,0 +1,4 @@
+TODO scan the host
+TODO enumerate the web app
+TODO check for default creds
+TODO write the report

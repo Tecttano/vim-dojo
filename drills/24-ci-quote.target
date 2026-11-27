@@ -1,0 +1,4 @@
+want: Write-Host "scan done"
+Write-Host "scan done"
+want: $ip = "10.10.10.5"
+$ip = "10.10.10.5"

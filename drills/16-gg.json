@@ -1,0 +1,5 @@
+{
+ "key": "gg",
+ "what": "gg jumps to the FIRST line of the file.",
+ "task": "Press G to go to the bottom first. Then gg to jump to the top line (DELETE ME) and dd it."
+}

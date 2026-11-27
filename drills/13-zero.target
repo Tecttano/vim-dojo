@@ -1,0 +1,4 @@
+Get-Process
+Get-Service | Where-Object Status -eq Running
+Get-ChildItem C:\Users
+Get-Content log.txt

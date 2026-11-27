@@ -1,0 +1,5 @@
+{
+ "key": ":%s",
+ "what": ":%s/old/new/g replaces every old with new in the whole file.",
+ "task": "Every line says 10.10.10.5 but the box moved to 10.10.10.9. Type :%s/10.10.10.5/10.10.10.9/g <Enter>."
+}

@@ -1,0 +1,5 @@
+{
+ "key": "G",
+ "what": "G jumps to the LAST line of the file.",
+ "task": "The last line says DELETE ME. Press G to jump there, then dd."
+}

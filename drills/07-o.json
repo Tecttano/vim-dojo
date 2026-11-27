@@ -1,0 +1,5 @@
+{
+ "key": "o",
+ "what": "o opens a new line BELOW and enters insert mode.",
+ "task": "Make the list count 1 to 6. On 'step 1' press o, type 'step 2', <Esc>. Repeat for 4 and 6."
+}

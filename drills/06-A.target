@@ -1,0 +1,4 @@
+nmap 10.10.10.5 -v
+gobuster dir -u http://10.10.10.5 -v
+nikto -h 10.10.10.5 -v
+curl http://10.10.10.5 -v

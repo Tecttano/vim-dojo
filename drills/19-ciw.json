@@ -1,0 +1,5 @@
+{
+ "key": "ciw",
+ "what": "ciw changes the WHOLE word, with the cursor anywhere inside it.",
+ "task": "Replace each WRONG with the word from its 'want' line. Land anywhere in WRONG (even the middle), ciw, type, <Esc>."
+}

@@ -1,0 +1,8 @@
+nmap -sC -sV
+JUNK
+gobuster dir
+JUNK
+nikto -h
+JUNK
+JUNK
+hydra

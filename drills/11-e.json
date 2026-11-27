@@ -1,0 +1,5 @@
+{
+ "key": "e",
+ "what": "e jumps forward to the END of the word.",
+ "task": "Every word ends with an extra Z. Press e to land on each Z, x to delete it."
+}

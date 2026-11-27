@@ -1,0 +1,6 @@
+want: nmap scans ports
+nmap scans ports
+want: hydra cracks logins
+hydra cracks logins
+want: john cracks hashes
+john cracks hashes

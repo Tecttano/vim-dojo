@@ -1,0 +1,5 @@
+{
+ "key": "/",
+ "what": "/ searches forward. Type /word then <Enter>; n goes to the next match.",
+ "task": "Somewhere in 61 lines is FINDME. Type /FINDME <Enter>, then dd. Don't scroll."
+}

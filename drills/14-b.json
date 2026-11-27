@@ -1,0 +1,5 @@
+{
+ "key": "b",
+ "what": "b jumps BACK to the start of the previous word.",
+ "task": "The LAST word of each line has an extra Q at its start. Press $ (end), then b, then x."
+}

@@ -1,0 +1,5 @@
+{
+ "key": "ci\"",
+ "what": "ci\" changes everything inside the quotes, from anywhere on the line.",
+ "task": "Replace each WRONG with the text from its 'want' line: ci\", type, <Esc>."
+}

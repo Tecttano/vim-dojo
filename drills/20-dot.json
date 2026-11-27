@@ -1,0 +1,5 @@
+{
+ "key": ".",
+ "what": "The dot repeats your last change. Do an edit once, then . to do it again.",
+ "task": "Delete every TODO word (and its space). Do the first with dw, then move to each other TODO and press ."
+}

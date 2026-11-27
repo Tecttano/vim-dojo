@@ -1,0 +1,6 @@
+want: nmap scans ports
+nmap WRONG ports
+want: hydra cracks logins
+hydra WRONG logins
+want: john cracks hashes
+john WRONG hashes

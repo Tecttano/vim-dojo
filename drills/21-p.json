@@ -1,0 +1,5 @@
+{
+ "key": "p",
+ "what": "p pastes what you last deleted or copied, below the cursor (for lines).",
+ "task": "The steps are out of order. dd a line, move to where it belongs, p pastes it below the cursor."
+}

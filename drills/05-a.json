@@ -1,0 +1,5 @@
+{
+ "key": "a",
+ "what": "a enters insert mode AFTER the cursor.",
+ "task": "Each tool name is missing its last letter. Cursor on the current last letter, a, type the letter, <Esc>."
+}

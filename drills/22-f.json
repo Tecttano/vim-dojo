@@ -1,0 +1,5 @@
+{
+ "key": "f",
+ "what": "f then a character jumps onto the next copy of that character on the line.",
+ "task": "Each line has one stray '!'. Press f! to jump onto it, then x."
+}

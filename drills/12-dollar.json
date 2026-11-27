@@ -1,0 +1,5 @@
+{
+ "key": "$",
+ "what": "$ jumps to the last character of the line.",
+ "task": "Every line ends with a stray ';'. Press $ then x on each line."
+}

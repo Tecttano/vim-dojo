@@ -1,0 +1,5 @@
+{
+ "key": "0",
+ "what": "0 (zero) jumps to the first character of the line.",
+ "task": "Every line starts with a stray '>'. Press $ to go to the end, then 0 to come back, then x."
+}

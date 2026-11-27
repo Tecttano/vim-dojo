@@ -1,0 +1,5 @@
+{
+ "key": "5j",
+ "what": "A number before j or k repeats it: 5j jumps 5 lines down, 3k 3 lines up.",
+ "task": "Delete the three DELETE ME lines. Read the jump from the gutter numbers: if a target shows 4, press 4j (never jjjj), then dd."
+}

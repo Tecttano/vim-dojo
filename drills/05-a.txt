@@ -1,0 +1,5 @@
+nma
+gobuste
+hydr
+sqlma
+hashca

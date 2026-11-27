@@ -1,0 +1,5 @@
+{
+ "key": "A",
+ "what": "A jumps to the END of the line and enters insert mode.",
+ "task": "Add ' -v' to the end of every command. Cursor anywhere on the line, A, type ' -v', <Esc>."
+}

@@ -1,0 +1,5 @@
+{
+ "key": "cw",
+ "what": "cw deletes to the end of the word and puts you in insert mode.",
+ "task": "Replace each WRONG with the word from the 'want' line above it: cursor on the W, cw, type, <Esc>."
+}

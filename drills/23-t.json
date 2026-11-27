@@ -1,0 +1,5 @@
+{
+ "key": "dt",
+ "what": "t then a character jumps to just BEFORE it. dt deletes up to it.",
+ "task": "Each line starts with junk before the word KEEP. Cursor at line start, press dtK."
+}

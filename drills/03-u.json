@@ -1,0 +1,5 @@
+{
+ "key": "u",
+ "what": "u undoes your last change. Press it again to undo the one before.",
+ "task": "Move down to 'line 1'. Press dd eight times to delete every line. Then press u exactly three times."
+}
